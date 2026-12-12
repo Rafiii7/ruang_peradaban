@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <rect width="200" height="200" rx="25" fill="#E8EAF6"/>
+  <!-- Bintang Kuning Berkilau -->
+  <g transform="translate(100,105) scale(0.85) translate(-100,-100)">
+    <!-- Aura Glow Bintang -->
+    <polygon points="100,15 125,75 190,75 137,115 157,175 100,138 43,175 63,115 10,75 75,75" fill="#FFF59D" transform="scale(1.15) translate(-15,-15)"/>
+    <!-- Bintang Utama -->
+    <polygon points="100,15 125,75 190,75 137,115 157,175 100,138 43,175 63,115 10,75 75,75" fill="#FFD54F" stroke="#FFA000" stroke-width="4"/>
+    <!-- Bayangan Dalam Bintang -->
+    <polygon points="100,15 125,75 100,138 43,175 63,115 10,75 75,75" fill="#FFCA28"/>
+    <!-- Kilauan Bintang Kecil -->
+    <circle cx="85" cy="70" r="5" fill="#FFFFFF"/>
+    <circle cx="140" cy="130" r="4" fill="#FFFFFF"/>
+  </g>
+</svg>

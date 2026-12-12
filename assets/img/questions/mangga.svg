@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <rect width="200" height="200" rx="25" fill="#F1F8E9"/>
+  <!-- Buah Mangga Manis -->
+  <!-- Tangkai -->
+  <path d="M100 48 Q104 30 115 25" stroke="#5D4037" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <!-- Daun Hijau Segar -->
+  <path d="M102 38 Q135 25 145 42 Q130 55 102 38 Z" fill="#43A047"/>
+  <path d="M105 37 L138 41" stroke="#2E7D32" stroke-width="2" stroke-linecap="round"/>
+  <!-- Buah Mangga Gendut Segar -->
+  <path d="M100 50 C145 50, 160 100, 140 145 C125 175, 80 178, 62 145 C42 110, 60 50, 100 50 Z" fill="#FFA000"/>
+  <!-- Gradasi Kemerahan / Oranye Matang -->
+  <path d="M100 50 C135 50, 155 85, 142 125 C130 155, 95 165, 85 155 C120 140, 130 85, 100 50 Z" fill="#FFB300" opacity="0.8"/>
+  <path d="M68 85 C60 115, 75 145, 95 155 C70 145, 55 115, 68 85 Z" fill="#7CB342" opacity="0.8"/>
+  <!-- Kilau Buah Segar -->
+  <ellipse cx="88" cy="80" rx="8" ry="18" transform="rotate(-20 88 80)" fill="#FFFFFF" opacity="0.35"/>
+</svg>

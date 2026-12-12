@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <rect width="200" height="200" rx="25" fill="#E8F5E9"/>
+  <!-- Tas Ransel Sekolah -->
+  <path d="M75 55 C75 35, 125 35, 125 55" stroke="#7B1FA2" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <!-- Badan Tas -->
+  <rect x="50" y="55" width="100" height="110" rx="22" fill="#AB47BC"/>
+  <!-- Kantong Depan -->
+  <rect x="65" y="100" width="70" height="55" rx="14" fill="#CE93D8"/>
+  <!-- Resleting / Zipper -->
+  <line x1="65" y1="108" x2="135" y2="108" stroke="#7B1FA2" stroke-width="4" stroke-dasharray="4,3"/>
+  <circle cx="100" cy="125" r="6" fill="#FFEB3B"/>
+  <!-- Garis Hiasan / Aksen -->
+  <path d="M50 80 Q100 95 150 80" stroke="#8E24AA" stroke-width="5" fill="none"/>
+  <!-- Gantungan Tas Ceria -->
+  <circle cx="60" cy="70" r="5" fill="#FF5722"/>
+</svg>

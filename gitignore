@@ -1,0 +1,17 @@
+
+.env
+.env.*
+!.env.example
+
+/config/database.php
+/database/ruang_peradaban.sql
+
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.old
+
+cache/
+temp/
